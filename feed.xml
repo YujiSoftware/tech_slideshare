@@ -6,6 +6,16 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>C# 15 / .NET 11 の新機能 (neno)</title>
+        <link>https://speakerdeck.com/nenonaninu/dotnet-lab-csharp15-dotnet11</link>
+        <dc:date>2026-11-28T15:00:00Z</dc:date>
+    </item>
+    <item>
+        <title>TMTOWTDI キャリア駅伝 〜転生したらCTOだった〜 (ar_tama)</title>
+        <link>https://speakerdeck.com/ar_tama/ekiden</link>
+        <dc:date>2026-11-28T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>意思決定の構造を読み解く コードリーディング技法 (SansanTech)</title>
         <link>https://speakerdeck.com/sansantech/261127</link>
         <dc:date>2026-11-27T15:00:00Z</dc:date>
@@ -93,16 +103,6 @@
     <item>
         <title>Semi-Realtime Data Warehouse with Trino, Apache Arrow, and Iceberg (Tomohiro Hashidate)</title>
         <link>https://speakerdeck.com/joker1007/slides-bfb23f65-d603-4ad6-abc2-dfaae687d0ca</link>
-        <dc:date>2026-11-27T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>Perlと歩む未来  - go-perl がつなぐPerlの過去と未来 - (Masaaki Goshima)</title>
-        <link>https://speakerdeck.com/goccy/perl-to-ayumu-mirai-go-perl-ga-tsunagu-perl-no-kako-to-mirai</link>
-        <dc:date>2026-11-27T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>データサイエンティストの Claude Code 活用術-Claude Code にデータ分析をさせる方法論 (よっしーDS)</title>
-        <link>https://speakerdeck.com/yossyds/deta-saientisuto-no-claude-code-katsuyoujutsu</link>
         <dc:date>2026-11-27T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
