@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>HTTPの更なる高速化を支える新しい輻輳制御技術 (kazuho)</title>
+        <link>https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu</link>
+        <dc:date>2026-11-28T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>本人確認システムを内製するということ #yapcjapan (すてにゃん)</title>
         <link>https://speakerdeck.com/stefafafan/insourcing-ekyc-system</link>
         <dc:date>2026-11-28T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>NOT A HOTELのスマートホームが実践する、非日常の体験を止めない可用性設計 (imashin)</title>
         <link>https://speakerdeck.com/shinsuke_imai/2026-akitekucha-conference-nota</link>
-        <dc:date>2026-11-27T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>イベント駆動とイベントソーシングで業務フローを支えられるアーキテクチャへ挑戦 (10xinc)</title>
-        <link>https://speakerdeck.com/10xinc/slide-submission</link>
         <dc:date>2026-11-27T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
