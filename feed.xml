@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>Microsoft 365 E5 がなくても使える Microsoft Purview_20261128 (Kaeru Nakai,@KaeruNakai)</title>
+        <link>https://www.docswell.com/s/KaeruNakai/5GNDD9-2026-11-28-135202</link>
+        <dc:date>2026-11-28T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>C# 15 / .NET 11 の新機能 (neno)</title>
         <link>https://speakerdeck.com/nenonaninu/dotnet-lab-csharp15-dotnet11</link>
         <dc:date>2026-11-28T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>リファクタリング再入門 - AI時代の価値考察 (nagise)</title>
         <link>https://speakerdeck.com/nagise/2026-jjug-ccc-fall</link>
-        <dc:date>2026-11-27T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>Semi-Realtime Data Warehouse with Trino, Apache Arrow, and Iceberg (Tomohiro Hashidate)</title>
-        <link>https://speakerdeck.com/joker1007/slides-bfb23f65-d603-4ad6-abc2-dfaae687d0ca</link>
         <dc:date>2026-11-27T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
