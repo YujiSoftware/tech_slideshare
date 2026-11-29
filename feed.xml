@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>DevFest Tokyo 2026: 2026年のGemini最新動向と、AIとの付き合い方</title>
+        <link>https://docs.google.com/presentation/d/e/2PACX-1vTEAE5E6HAhMvCJ8sXg7GRZYDr-CWCyGvfyWA5gWeryEO5dVRs2wSjaPxOVQzTuh_37xKXySoPEwOSd/pub</link>
+        <dc:date>2026-11-29T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>No Review で実現する高速開発 ― レビューをする領域・しない領域 (toshimaru)</title>
         <link>https://speakerdeck.com/toshimaru/no-review-development</link>
         <dc:date>2026-11-28T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>AI活用の足場をAIでつくる ─AIハーネスで実現する基幹システムのモダナイズ (ZOZO Developers)</title>
         <link>https://speakerdeck.com/zozotech/ai-harness-core-system-modernization</link>
-        <dc:date>2026-11-27T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>Azure で構築する Production-Ready な AI Agent アーキテクチャベストプラクティス (miyake)</title>
-        <link>https://speakerdeck.com/miyake/archconf2026</link>
         <dc:date>2026-11-27T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
