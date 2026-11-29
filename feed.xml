@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>ソフトウェアの実装と事業戦略を結びつけよう！ (増田 亨)</title>
+        <link>https://speakerdeck.com/masuda220/jjugccc2026fall</link>
+        <dc:date>2026-11-28T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>すべてのものはパッチである / YAPC::Tokyo2026 (FUJIWARA Shunichiro)</title>
         <link>https://speakerdeck.com/fujiwara3/yapc-tokyo2026</link>
         <dc:date>2026-11-28T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>AI駆動開発の1年後 〜実装の自動化から、開発ライフサイクル全体の自動化へ〜 (tbashiyy)</title>
         <link>https://speakerdeck.com/tbashiyy/ai-kudou-kaihatsu-no-1-toshigo</link>
-        <dc:date>2026-11-27T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>実践！オンボーディングRTA 〜難易度SSSのエンジニアリングマネージャーを3ヶ月で引き継ぐ技術〜 / Onboarding Speedrun — Your Mission: Complete an SSS-Rank Engineering Manager Handoff in Three Months (ar_tama)</title>
-        <link>https://speakerdeck.com/ar_tama/onboarding-speedrun</link>
         <dc:date>2026-11-27T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
