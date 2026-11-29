@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>それでも、なぜ書くのか / YAPC::Tokyo 2026 LT (moznion)</title>
+        <link>https://speakerdeck.com/moznion/yapc2026lt</link>
+        <dc:date>2026-11-29T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>DevFest Tokyo 2026: 2026年のGemini最新動向と、AIとの付き合い方</title>
         <link>https://docs.google.com/presentation/d/e/2PACX-1vTEAE5E6HAhMvCJ8sXg7GRZYDr-CWCyGvfyWA5gWeryEO5dVRs2wSjaPxOVQzTuh_37xKXySoPEwOSd/pub</link>
         <dc:date>2026-11-29T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>音声対話システムのオブザーバビリティ (ryuichi1208)</title>
         <link>https://speakerdeck.com/ryuichi1208/onsei-taiwa-shisutemu-no-64f191f4-bf53-4d70-a4c7-9fd53e2cad8b</link>
-        <dc:date>2026-11-27T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>AI活用の足場をAIでつくる ─AIハーネスで実現する基幹システムのモダナイズ (ZOZO Developers)</title>
-        <link>https://speakerdeck.com/zozotech/ai-harness-core-system-modernization</link>
         <dc:date>2026-11-27T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
