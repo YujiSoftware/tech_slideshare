@@ -6,6 +6,16 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>本人確認システムを内製するということ #yapcjapan (すてにゃん)</title>
+        <link>https://speakerdeck.com/stefafafan/insourcing-ekyc-system</link>
+        <dc:date>2026-11-28T15:00:00Z</dc:date>
+    </item>
+    <item>
+        <title>みんなでつくって壊して 直して学ぼう！Kubernetes！ (Aoi Takahashi)</title>
+        <link>https://speakerdeck.com/aoi1/minna-de-tsuku-te-kowashi-te-naoshi-te-manabou-kubernetes-haifuyou-1</link>
+        <dc:date>2026-11-28T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>ソフトウェアの実装と事業戦略を結びつけよう！ (増田 亨)</title>
         <link>https://speakerdeck.com/masuda220/jjugccc2026fall</link>
         <dc:date>2026-11-28T15:00:00Z</dc:date>
@@ -93,16 +103,6 @@
     <item>
         <title>イベント駆動とイベントソーシングで業務フローを支えられるアーキテクチャへ挑戦 (10xinc)</title>
         <link>https://speakerdeck.com/10xinc/slide-submission</link>
-        <dc:date>2026-11-27T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>プラットフォームは誰のために、何を引き受けるのか AIエージェント時代に問い直すPlatform Engineering (Kazuto Kusama)</title>
-        <link>https://speakerdeck.com/jacopen/purattofomu-ha-dare-no-tame-ni-nani-o-hikiukeru-no-ka-ai-ejento-jidai-ni-toi-naosu-platform-engineering</link>
-        <dc:date>2026-11-27T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>AI駆動開発の1年後 〜実装の自動化から、開発ライフサイクル全体の自動化へ〜 (tbashiyy)</title>
-        <link>https://speakerdeck.com/tbashiyy/ai-kudou-kaihatsu-no-1-toshigo</link>
         <dc:date>2026-11-27T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
