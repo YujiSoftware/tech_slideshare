@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>AIに実装を任せるなら、人間は何を書くのか？ ― SoutherによるExample駆動開発 (Hiroto YAMAKAWA)</title>
+        <link>https://speakerdeck.com/gishi_yama/jjugccc26f</link>
+        <dc:date>2026-11-29T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>テストとアーキテクチャの不可分な関係  / Testing_and_Architecture_An_Inseparable_Relationship (SHIMANE, Yoshikazu)</title>
         <link>https://speakerdeck.com/shimashima35/testing-and-architecture-an-inseparable-relationship</link>
         <dc:date>2026-11-29T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>意思決定の構造を読み解く コードリーディング技法 (SansanTech)</title>
         <link>https://speakerdeck.com/sansantech/261127</link>
-        <dc:date>2026-11-27T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>CTOからエンジニアへ (Issei Naruta)</title>
-        <link>https://speakerdeck.com/mirakui/20261127-yapc-lt</link>
         <dc:date>2026-11-27T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
