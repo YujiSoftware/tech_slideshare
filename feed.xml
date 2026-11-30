@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>AI時代の実践・Reflex入門</title>
+        <link>https://docs.google.com/presentation/u/0/d/1-UZyuK0cSXkaZtIasMSgkTgW2Gyuljur7JLq38P_Y2k/preview</link>
+        <dc:date>2026-11-29T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>AIがコードを書く時代のPRレビュー再設計 (ZOZO Developers)</title>
         <link>https://speakerdeck.com/zozotech/ai-era-pr-review-redesign</link>
         <dc:date>2026-11-29T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>20261128 YAPC::Tokyo テーブルはクラスではない： SQLファーストなスキーマ管理</title>
         <link>https://docs.google.com/presentation/d/1R80oV7fi4L_j2RPMZoYedkQ9L7bHqdKfg2eGLpUsGY0/preview</link>
-        <dc:date>2026-11-27T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>君もユーザー体験バリデーターにならないか？UI品質を向上させるデザイン批評の技術 (ninjinkun)</title>
-        <link>https://speakerdeck.com/ninjinkun/user-experience-validator</link>
         <dc:date>2026-11-27T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
