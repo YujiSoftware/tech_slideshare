@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>攻撃しやすそうな組織の調査 (はるきち,@halkichisec)</title>
+        <link>https://www.docswell.com/s/7847837919/KQ2V33-2026-11-30-124609</link>
+        <dc:date>2026-11-29T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>内製 Background Agent “haro” が目指す世界 (sivchari)</title>
         <link>https://speakerdeck.com/sivchari/software-factory-harness-lt</link>
         <dc:date>2026-11-29T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>C# 15 / .NET 11 の新機能 (neno)</title>
         <link>https://speakerdeck.com/nenonaninu/dotnet-lab-csharp15-dotnet11</link>
-        <dc:date>2026-11-28T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>TMTOWTDI キャリア駅伝 〜転生したらCTOだった〜 (ar_tama)</title>
-        <link>https://speakerdeck.com/ar_tama/ekiden</link>
         <dc:date>2026-11-28T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
