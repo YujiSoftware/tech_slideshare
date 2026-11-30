@@ -6,6 +6,16 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>プロダクトを支える 認可基盤への要求とその解決 / bakuraku_authz_introduction (convto)</title>
+        <link>https://speakerdeck.com/convto/slides-75f22941-3e0e-4b77-977b-21a7c9613f98</link>
+        <dc:date>2026-11-30T15:00:00Z</dc:date>
+    </item>
+    <item>
+        <title>LLM-poweredなCVE哨戒システムを運用してみた結果 / LLM-powered CVE patrol system (moznion)</title>
+        <link>https://speakerdeck.com/moznion/llm-powered-cve-patrol-system</link>
+        <dc:date>2026-11-30T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>攻撃しやすそうな組織の調査 (はるきち,@halkichisec)</title>
         <link>https://www.docswell.com/s/7847837919/KQ2V33-2026-11-30-124609</link>
         <dc:date>2026-11-29T15:00:00Z</dc:date>
@@ -93,16 +103,6 @@
     <item>
         <title>すべてのものはパッチである / YAPC::Tokyo2026 (FUJIWARA Shunichiro)</title>
         <link>https://speakerdeck.com/fujiwara3/yapc-tokyo2026</link>
-        <dc:date>2026-11-28T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>Microsoft 365 E5 がなくても使える Microsoft Purview_20261128 (Kaeru Nakai,@KaeruNakai)</title>
-        <link>https://www.docswell.com/s/KaeruNakai/5GNDD9-2026-11-28-135202</link>
-        <dc:date>2026-11-28T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>C# 15 / .NET 11 の新機能 (neno)</title>
-        <link>https://speakerdeck.com/nenonaninu/dotnet-lab-csharp15-dotnet11</link>
         <dc:date>2026-11-28T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
