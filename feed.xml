@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>AIがコードを書く時代のPRレビュー再設計 (ZOZO Developers)</title>
+        <link>https://speakerdeck.com/zozotech/ai-era-pr-review-redesign</link>
+        <dc:date>2026-11-29T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>それでも、なぜ書くのか / YAPC::Tokyo 2026 LT (moznion)</title>
         <link>https://speakerdeck.com/moznion/yapc2026lt</link>
         <dc:date>2026-11-29T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>君もユーザー体験バリデーターにならないか？UI品質を向上させるデザイン批評の技術 (ninjinkun)</title>
         <link>https://speakerdeck.com/ninjinkun/user-experience-validator</link>
-        <dc:date>2026-11-27T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>音声対話システムのオブザーバビリティ (ryuichi1208)</title>
-        <link>https://speakerdeck.com/ryuichi1208/onsei-taiwa-shisutemu-no-64f191f4-bf53-4d70-a4c7-9fd53e2cad8b</link>
         <dc:date>2026-11-27T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
