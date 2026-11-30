@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>AIエージェントのためのオントロジーとFDEの現在地 (Kazuhito Go)</title>
+        <link>https://speakerdeck.com/kazuhitogo/hitachi-it-yuzakai-to-fde-no-genzaichi-upcjpaa00050899</link>
+        <dc:date>2026-11-29T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>そのメソッド_誰が足した？Class が書き換わる3つのタイミング (onfi)</title>
         <link>https://speakerdeck.com/onfi/sono-mesoddo-dare-ga-tashita</link>
         <dc:date>2026-11-29T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>CQRS+ES実践ガイド / CQRS+ES Practice Guide (nrs)</title>
         <link>https://speakerdeck.com/nrslib/cqrs-es-practice-guide</link>
-        <dc:date>2026-11-27T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>情報の非対称性を観測し、設計し、コントロールする (Hiroto Gamo)</title>
-        <link>https://speakerdeck.com/gamonges_dresscode/jouhou-no-hitaishousei-o-kansoku-shi-sekkei-shi-kontororu-suru-1</link>
         <dc:date>2026-11-27T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
