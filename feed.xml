@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>XR Kaigi 2026 - 3DGS ＆ XGRIDS - 基礎 &amp;amp;応用術 v2 (龍 lilea,@lileaLab)</title>
+        <link>https://www.docswell.com/s/lileaLab/K6NXY9-261201</link>
+        <dc:date>2026-12-01T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>ghalet (GitHub Actions + let) でSelf-hosted runnerをお手軽にスケールする (Masayuki Matsuki,@songmu)</title>
         <link>https://www.docswell.com/s/Songmu/KWRD74-ghalet</link>
         <dc:date>2026-11-30T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>HTTPの更なる高速化を支える新しい輻輳制御技術 (kazuho)</title>
         <link>https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu</link>
-        <dc:date>2026-11-28T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>本人確認システムを内製するということ #yapcjapan (すてにゃん)</title>
-        <link>https://speakerdeck.com/stefafafan/insourcing-ekyc-system</link>
         <dc:date>2026-11-28T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
