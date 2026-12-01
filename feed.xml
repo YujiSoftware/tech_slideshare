@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>ghalet (GitHub Actions + let) でSelf-hosted runnerをお手軽にスケールする (Masayuki Matsuki,@songmu)</title>
+        <link>https://www.docswell.com/s/Songmu/KWRD74-ghalet</link>
+        <dc:date>2026-11-30T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>マルチプロダクト SaaS における認証基盤の立ち上げ 〜人と AI エージェントが混在する環境で基盤が担う責務〜 (Daiki Murayama)</title>
         <link>https://speakerdeck.com/dada4386/loglass-multi-product-auth-platform-ai-agent</link>
         <dc:date>2026-11-30T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>本人確認システムを内製するということ #yapcjapan (すてにゃん)</title>
         <link>https://speakerdeck.com/stefafafan/insourcing-ekyc-system</link>
-        <dc:date>2026-11-28T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>みんなでつくって壊して 直して学ぼう！Kubernetes！ (Aoi Takahashi)</title>
-        <link>https://speakerdeck.com/aoi1/minna-de-tsuku-te-kowashi-te-naoshi-te-manabou-kubernetes-haifuyou-1</link>
         <dc:date>2026-11-28T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
