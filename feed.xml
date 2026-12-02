@@ -6,6 +6,16 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>KV Cache Deep Dive (NTT docomo Business)</title>
+        <link>https://speakerdeck.com/nttcom/kv-cache-deep-dive</link>
+        <dc:date>2026-12-01T15:00:00Z</dc:date>
+    </item>
+    <item>
+        <title>変化するLLM、壊れるハーネス — 品質を守るための評価と構造化 (nrs)</title>
+        <link>https://speakerdeck.com/nrslib/llms-evolve-harnesses-break</link>
+        <dc:date>2026-12-01T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>AI・ML領域におけるAIエージェントによる自律的研究と自己改善 / autonomous research agent and self-improvement (satoshihirose)</title>
         <link>https://speakerdeck.com/satoshihirose/kek-nii-slides</link>
         <dc:date>2026-12-01T15:00:00Z</dc:date>
@@ -93,16 +103,6 @@
     <item>
         <title>AIがコードを書く時代のPRレビュー再設計 (ZOZO Developers)</title>
         <link>https://speakerdeck.com/zozotech/ai-era-pr-review-redesign</link>
-        <dc:date>2026-11-29T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>それでも、なぜ書くのか / YAPC::Tokyo 2026 LT (moznion)</title>
-        <link>https://speakerdeck.com/moznion/yapc2026lt</link>
-        <dc:date>2026-11-29T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>DevFest Tokyo 2026: 2026年のGemini最新動向と、AIとの付き合い方</title>
-        <link>https://docs.google.com/presentation/d/e/2PACX-1vTEAE5E6HAhMvCJ8sXg7GRZYDr-CWCyGvfyWA5gWeryEO5dVRs2wSjaPxOVQzTuh_37xKXySoPEwOSd/pub</link>
         <dc:date>2026-11-29T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
