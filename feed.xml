@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>AI・ML領域におけるAIエージェントによる自律的研究と自己改善 / autonomous research agent and self-improvement (satoshihirose)</title>
+        <link>https://speakerdeck.com/satoshihirose/kek-nii-slides</link>
+        <dc:date>2026-12-01T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>AI-Readyでビジネスデータを価値に変える！1,000万件超の企業・事業所データ基盤 (SansanTech)</title>
         <link>https://speakerdeck.com/sansantech/261130</link>
         <dc:date>2026-12-01T15:00:00Z</dc:date>
@@ -99,10 +104,5 @@
         <title>DevFest Tokyo 2026: 2026年のGemini最新動向と、AIとの付き合い方</title>
         <link>https://docs.google.com/presentation/d/e/2PACX-1vTEAE5E6HAhMvCJ8sXg7GRZYDr-CWCyGvfyWA5gWeryEO5dVRs2wSjaPxOVQzTuh_37xKXySoPEwOSd/pub</link>
         <dc:date>2026-11-29T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>No Review で実現する高速開発 ― レビューをする領域・しない領域 (toshimaru)</title>
-        <link>https://speakerdeck.com/toshimaru/no-review-development</link>
-        <dc:date>2026-11-28T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
