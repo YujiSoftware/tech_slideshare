@@ -6,6 +6,16 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>AI時代のスタートアップエコシステ厶から考究する技術的負債との向き合い方 (memory)</title>
+        <link>https://speakerdeck.com/m3m0r7/thinking-about-tech-debt-in-ai-era-rev3</link>
+        <dc:date>2026-12-03T15:00:00Z</dc:date>
+    </item>
+    <item>
+        <title>AIによって現実になった形式仕様駆動開発 / AI Makes Formal Specification–Driven Development a Reality (nrs)</title>
+        <link>https://speakerdeck.com/nrslib/ai-makes-formal-specification-driven-development-a-reality</link>
+        <dc:date>2026-12-03T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>みんながAIを自由に使える会社を、情シスはどうつくるか - AI for Everyone, Built by IT  (Sawada Sho)</title>
         <link>https://speakerdeck.com/shao1555/ai-for-everyone-built-by-it-minna-ga-ai-o-jiyuu-ni-tsukaeru-kaisha-o-jou-ha-dou-tsukuru-ka-ea99490e-7f77-4285-a801-adc3f893d69a</link>
         <dc:date>2026-12-02T15:00:00Z</dc:date>
@@ -93,16 +103,6 @@
     <item>
         <title>AIに実装を任せるなら、人間は何を書くのか？ ― SoutherによるExample駆動開発 (Hiroto YAMAKAWA)</title>
         <link>https://speakerdeck.com/gishi_yama/jjugccc26f</link>
-        <dc:date>2026-11-29T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>テストとアーキテクチャの不可分な関係  / Testing_and_Architecture_An_Inseparable_Relationship (SHIMANE, Yoshikazu)</title>
-        <link>https://speakerdeck.com/shimashima35/testing-and-architecture-an-inseparable-relationship</link>
-        <dc:date>2026-11-29T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>AIエージェントのためのオントロジーとFDEの現在地 (Kazuhito Go)</title>
-        <link>https://speakerdeck.com/kazuhitogo/hitachi-it-yuzakai-to-fde-no-genzaichi-upcjpaa00050899</link>
         <dc:date>2026-11-29T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
