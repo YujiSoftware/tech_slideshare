@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>完璧なセキュリティが無理なら いったいどうすれば良いのか / 2026.12.4 札幌編 (Riotaro OKADA)</title>
+        <link>https://speakerdeck.com/okdt/sapporo-perfectsecurity202612</link>
+        <dc:date>2026-12-04T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>改めて語ろう、Goにおける直和型の実践とその課題 / hatena.go #3 (utagawa kiki)</title>
         <link>https://speakerdeck.com/utgwkk/utgwkk-hatena-dot-go-3</link>
         <dc:date>2026-12-03T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>攻撃しやすそうな組織の調査 (はるきち,@halkichisec)</title>
         <link>https://www.docswell.com/s/7847837919/KQ2V33-2026-11-30-124609</link>
-        <dc:date>2026-11-29T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>内製 Background Agent “haro” が目指す世界 (sivchari)</title>
-        <link>https://speakerdeck.com/sivchari/software-factory-harness-lt</link>
         <dc:date>2026-11-29T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
