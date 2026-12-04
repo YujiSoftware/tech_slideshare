@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>改めて語ろう、Goにおける直和型の実践とその課題 / hatena.go #3 (utagawa kiki)</title>
+        <link>https://speakerdeck.com/utgwkk/utgwkk-hatena-dot-go-3</link>
+        <dc:date>2026-12-03T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>AI時代のスタートアップエコシステ厶から考究する技術的負債との向き合い方 (memory)</title>
         <link>https://speakerdeck.com/m3m0r7/thinking-about-tech-debt-in-ai-era-rev3</link>
         <dc:date>2026-12-03T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>内製 Background Agent “haro” が目指す世界 (sivchari)</title>
         <link>https://speakerdeck.com/sivchari/software-factory-harness-lt</link>
-        <dc:date>2026-11-29T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>AIに実装を任せるなら、人間は何を書くのか？ ― SoutherによるExample駆動開発 (Hiroto YAMAKAWA)</title>
-        <link>https://speakerdeck.com/gishi_yama/jjugccc26f</link>
         <dc:date>2026-11-29T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
