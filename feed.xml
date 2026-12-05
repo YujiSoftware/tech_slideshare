@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>AIで失敗しがちなHTMLコーディング (IKEDA Yasunobu)</title>
+        <link>https://speakerdeck.com/clockmaker/261205-ai-slop</link>
+        <dc:date>2026-12-04T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>Railsから盗んだもの盗まなかったもの (moznion)</title>
         <link>https://speakerdeck.com/moznion/shounanka7</link>
         <dc:date>2026-12-04T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>「何req/s耐えた」で終わらせない — 事業の成長とつなげる負荷テスト / YAPC::Tokyo2026 (zosokh)</title>
         <link>https://speakerdeck.com/kazatohiei/yapc-tokyo-2026-loadtest</link>
-        <dc:date>2026-12-01T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>XR Kaigi 2026 - 3DGS ＆ XGRIDS - 基礎 &amp;amp;応用術 v2 (龍 lilea,@lileaLab)</title>
-        <link>https://www.docswell.com/s/lileaLab/K6NXY9-261201</link>
         <dc:date>2026-12-01T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
