@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>暗号技術を知ろう (tetsu_1008)</title>
+        <link>https://speakerdeck.com/tetsu1008/angou-gijutsu-o-shirou</link>
+        <dc:date>2026-12-05T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>Rails to Next.js Without a Big Bang (Firdaus Al Ghifari)</title>
         <link>https://speakerdeck.com/alghi/alghi-rails-to-next-dot-js-without-a-big-bang-en-ja</link>
         <dc:date>2026-12-05T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>AI・ML領域におけるAIエージェントによる自律的研究と自己改善 / autonomous research agent and self-improvement (satoshihirose)</title>
         <link>https://speakerdeck.com/satoshihirose/kek-nii-slides</link>
-        <dc:date>2026-12-01T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>AI-Readyでビジネスデータを価値に変える！1,000万件超の企業・事業所データ基盤 (SansanTech)</title>
-        <link>https://speakerdeck.com/sansantech/261130</link>
         <dc:date>2026-12-01T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
