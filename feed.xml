@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>大容量ファイルをブラウザで扱う： OPFSを中心としたストレージ設計で分かったこと (AkaakuHub)</title>
+        <link>https://speakerdeck.com/akaakuhub/frocache-fec-tokyo-2026-v37-with-citations</link>
+        <dc:date>2026-12-08T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>SRE Meetup (hatappi)</title>
         <link>https://speakerdeck.com/hatappi/mercari-sre-agent-alert-incident-550ee83c-3de0-48d9-b68d-9577e28b9601</link>
         <dc:date>2026-12-07T15:00:00Z</dc:date>
@@ -99,10 +104,5 @@
         <title>新しい技術を試すおもちゃとして個人サイトを使う (mimifuwacc)</title>
         <link>https://speakerdeck.com/mimifuwacc/gakusei-enjinia-bounenkai-2026</link>
         <dc:date>2026-12-02T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>KV Cache Deep Dive (NTT docomo Business)</title>
-        <link>https://speakerdeck.com/nttcom/kv-cache-deep-dive</link>
-        <dc:date>2026-12-01T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
