@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>SRE Meetup (hatappi)</title>
+        <link>https://speakerdeck.com/hatappi/mercari-sre-agent-alert-incident-550ee83c-3de0-48d9-b68d-9577e28b9601</link>
+        <dc:date>2026-12-07T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>あなたはいくつ知ってる？ コードの品質を上げる自動テスト手法n選 (つくぼし)</title>
         <link>https://speakerdeck.com/tsukuboshi/funabashi-anata-ha-ikutsu-shi-teru-kodo-no-hinshitsu-o-ageru-jidou-tesuto-shuhou-n-sen</link>
         <dc:date>2026-12-06T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>KV Cache Deep Dive (NTT docomo Business)</title>
         <link>https://speakerdeck.com/nttcom/kv-cache-deep-dive</link>
-        <dc:date>2026-12-01T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>変化するLLM、壊れるハーネス — 品質を守るための評価と構造化 (nrs)</title>
-        <link>https://speakerdeck.com/nrslib/llms-evolve-harnesses-break</link>
         <dc:date>2026-12-01T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
