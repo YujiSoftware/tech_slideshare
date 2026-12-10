@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>YAPC::Tokyo 2026で生み落としたコンテンツたちの狙いと今後 #yapcjapan_smarthr (pastak)</title>
+        <link>https://speakerdeck.com/pastak/yapcjapan-smarthr</link>
+        <dc:date>2026-12-09T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>コーディングを丸投げし続けるために (FUJIWARA Shunichiro)</title>
         <link>https://speakerdeck.com/fujiwara3/findy-thanksgiving-2026</link>
         <dc:date>2026-12-09T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>改めて語ろう、Goにおける直和型の実践とその課題 / hatena.go #3 (utagawa kiki)</title>
         <link>https://speakerdeck.com/utgwkk/utgwkk-hatena-dot-go-3</link>
-        <dc:date>2026-12-03T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>AI時代のスタートアップエコシステ厶から考究する技術的負債との向き合い方 (memory)</title>
-        <link>https://speakerdeck.com/m3m0r7/thinking-about-tech-debt-in-ai-era-rev3</link>
         <dc:date>2026-12-03T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
