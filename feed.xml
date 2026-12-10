@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>コーディングを丸投げし続けるために (FUJIWARA Shunichiro)</title>
+        <link>https://speakerdeck.com/fujiwara3/findy-thanksgiving-2026</link>
+        <dc:date>2026-12-09T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>Devin Bots で実現するソフトウェアファクトリー (kinopee)</title>
         <link>https://speakerdeck.com/kinopeee/devin-bots-software-factory</link>
         <dc:date>2026-12-09T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>AI時代のスタートアップエコシステ厶から考究する技術的負債との向き合い方 (memory)</title>
         <link>https://speakerdeck.com/m3m0r7/thinking-about-tech-debt-in-ai-era-rev3</link>
-        <dc:date>2026-12-03T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>AIによって現実になった形式仕様駆動開発 / AI Makes Formal Specification–Driven Development a Reality (nrs)</title>
-        <link>https://speakerdeck.com/nrslib/ai-makes-formal-specification-driven-development-a-reality</link>
         <dc:date>2026-12-03T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
