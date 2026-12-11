@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>Red Teamとは？ / What Is a Red Team? (NTT docomo Business)</title>
+        <link>https://speakerdeck.com/nttcom/what-is-a-redteam-haruka-hoshino</link>
+        <dc:date>2026-12-10T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>マイクロサービスにおけるトランザクション管理再考 ― AI駆動開発が直面するデータ整合性の課題と解決策 (Scalar, Inc.)</title>
         <link>https://speakerdeck.com/scalar/rethink-microservice-transaction-db-tech-showcase-2026</link>
         <dc:date>2026-12-10T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>AIが運用する時代のSaaS DB構成考察 - re:Invent 2026での発表を添えて - (Tatasuro Hisamori)</title>
         <link>https://speakerdeck.com/myfinder/agent-native-saas-db-dot-pptx</link>
-        <dc:date>2026-12-04T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>身の回りをすべてMuseに丸投げしてみた (imura,@rimulab9)</title>
-        <link>https://www.docswell.com/s/rimulab9/5GN3J4-20261204</link>
         <dc:date>2026-12-04T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
