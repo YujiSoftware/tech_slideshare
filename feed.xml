@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>MySQLのレプリケーション - はじめに - (Takanori Sejima)</title>
+        <link>https://speakerdeck.com/sejima/mysql-no-hajime-ni</link>
+        <dc:date>2026-12-11T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>Red Teamとは？ / What Is a Red Team? (NTT docomo Business)</title>
         <link>https://speakerdeck.com/nttcom/what-is-a-redteam-haruka-hoshino</link>
         <dc:date>2026-12-10T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>Railsから盗んだもの盗まなかったもの (moznion)</title>
         <link>https://speakerdeck.com/moznion/shounanka7</link>
-        <dc:date>2026-12-04T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>AIが運用する時代のSaaS DB構成考察 - re:Invent 2026での発表を添えて - (Tatasuro Hisamori)</title>
-        <link>https://speakerdeck.com/myfinder/agent-native-saas-db-dot-pptx</link>
         <dc:date>2026-12-04T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
