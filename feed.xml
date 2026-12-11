@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>マイクロサービスにおけるトランザクション管理再考 ― AI駆動開発が直面するデータ整合性の課題と解決策 (Scalar, Inc.)</title>
+        <link>https://speakerdeck.com/scalar/rethink-microservice-transaction-db-tech-showcase-2026</link>
+        <dc:date>2026-12-10T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>「依頼される」から「湧き上がる」技術広報へ (Pauli)</title>
         <link>https://speakerdeck.com/pauli/from-requested-to-organic-tech-pr</link>
         <dc:date>2026-12-10T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>身の回りをすべてMuseに丸投げしてみた (imura,@rimulab9)</title>
         <link>https://www.docswell.com/s/rimulab9/5GN3J4-20261204</link>
-        <dc:date>2026-12-04T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>形式手法特論：Lean における帰納法と Knaster-Tarski の不動点定理 #kernelvm / Kernel VM Study Hokuriku Part 9 (y_taka_23)</title>
-        <link>https://speakerdeck.com/ytaka23/kernelvm-hokuriku-09-001</link>
         <dc:date>2026-12-04T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
