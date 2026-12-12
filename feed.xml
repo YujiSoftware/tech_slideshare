@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>【しろおび向け】ゼロからわかるセキュリティフレームワーク 〜「先人の知恵」を現場の「要件」に変える3つのコツ〜 (milkist)</title>
+        <link>https://speakerdeck.com/milkist/zero-kara-wakaru-v1-1</link>
+        <dc:date>2026-12-11T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>MySQLのレプリケーション - はじめに - (Takanori Sejima)</title>
         <link>https://speakerdeck.com/sejima/mysql-no-hajime-ni</link>
         <dc:date>2026-12-11T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>AIで失敗しがちなHTMLコーディング (IKEDA Yasunobu)</title>
         <link>https://speakerdeck.com/clockmaker/261205-ai-slop</link>
-        <dc:date>2026-12-04T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>Railsから盗んだもの盗まなかったもの (moznion)</title>
-        <link>https://speakerdeck.com/moznion/shounanka7</link>
         <dc:date>2026-12-04T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
