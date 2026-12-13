@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>言語と文化を超えて：多国籍チームとAIで仕様ギャップを埋める実践事例 (Alvin Mariogani)</title>
+        <link>https://speakerdeck.com/alvinmariogani/pm-se-conference-2026</link>
+        <dc:date>2026-12-12T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title> Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤 (tonkotsuboy_com)</title>
         <link>https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868</link>
         <dc:date>2026-12-11T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>暗号技術を知ろう (tetsu_1008)</title>
         <link>https://speakerdeck.com/tetsu1008/angou-gijutsu-o-shirou</link>
-        <dc:date>2026-12-05T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>Rails to Next.js Without a Big Bang (Firdaus Al Ghifari)</title>
-        <link>https://speakerdeck.com/alghi/alghi-rails-to-next-dot-js-without-a-big-bang-en-ja</link>
         <dc:date>2026-12-05T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
