@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>Red Team推奨セキュリティ構成 (Ruslan Sayfiev)</title>
+        <link>https://speakerdeck.com/cryptopeg/red-team-recommended-architecture-ja</link>
+        <dc:date>2026-12-13T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>20261212_脆弱性が倍増する時代のセキュリティ (sei_ud)</title>
         <link>https://speakerdeck.com/seiud/20261212-zeijakusei-ga-baizou-suru-jidai-no-sekyuriti-v1</link>
         <dc:date>2026-12-13T15:00:00Z</dc:date>
@@ -99,10 +104,5 @@
         <title>SRE Meetup (hatappi)</title>
         <link>https://speakerdeck.com/hatappi/mercari-sre-agent-alert-incident-550ee83c-3de0-48d9-b68d-9577e28b9601</link>
         <dc:date>2026-12-07T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>あなたはいくつ知ってる？ コードの品質を上げる自動テスト手法n選 (つくぼし)</title>
-        <link>https://speakerdeck.com/tsukuboshi/funabashi-anata-ha-ikutsu-shi-teru-kodo-no-hinshitsu-o-ageru-jidou-tesuto-shuhou-n-sen</link>
-        <dc:date>2026-12-06T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
