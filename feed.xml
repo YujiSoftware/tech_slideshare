@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>AI がコードを書く時代フロントエンドの専門性はどこに宿るか (azukiazusa)</title>
+        <link>https://speakerdeck.com/azukiazusa1/slide-d6333a95-4249-47fb-846d-f5f7147c4460</link>
+        <dc:date>2026-12-13T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>Red Team推奨セキュリティ構成 (Ruslan Sayfiev)</title>
         <link>https://speakerdeck.com/cryptopeg/red-team-recommended-architecture-ja</link>
         <dc:date>2026-12-13T15:00:00Z</dc:date>
@@ -99,10 +104,5 @@
         <title>大容量ファイルをブラウザで扱う： OPFSを中心としたストレージ設計で分かったこと (AkaakuHub)</title>
         <link>https://speakerdeck.com/akaakuhub/frocache-fec-tokyo-2026-v37-with-citations</link>
         <dc:date>2026-12-08T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>SRE Meetup (hatappi)</title>
-        <link>https://speakerdeck.com/hatappi/mercari-sre-agent-alert-incident-550ee83c-3de0-48d9-b68d-9577e28b9601</link>
-        <dc:date>2026-12-07T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
