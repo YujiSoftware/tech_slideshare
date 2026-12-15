@@ -6,6 +6,16 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>haro の現在地と向かう先  / haro: Where We Are and Where We're Headed (itkq)</title>
+        <link>https://speakerdeck.com/itkq/slides-fd5ff67e-959a-4311-9d76-8a72c2c84fb5</link>
+        <dc:date>2026-12-15T15:00:00Z</dc:date>
+    </item>
+    <item>
+        <title>Agentic Software Factory のための Sandoboxing (Yuki Ito)</title>
+        <link>https://speakerdeck.com/110y/sandboxing-for-agentic-software-factory</link>
+        <dc:date>2026-12-15T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>Claude Projects が便利すぎて Claude Code+Agent View から乗り換えた話 (morimorikochan)</title>
         <link>https://speakerdeck.com/diggymo/claude-projects-ga-benri-sugi-te-claude-code-agent-view-kara-norikaeta-hanashi</link>
         <dc:date>2026-12-15T15:00:00Z</dc:date>
@@ -93,16 +103,6 @@
     <item>
         <title>Red Teamとは？ / What Is a Red Team? (NTT docomo Business)</title>
         <link>https://speakerdeck.com/nttcom/what-is-a-redteam-haruka-hoshino</link>
-        <dc:date>2026-12-10T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>マイクロサービスにおけるトランザクション管理再考 ― AI駆動開発が直面するデータ整合性の課題と解決策 (Scalar, Inc.)</title>
-        <link>https://speakerdeck.com/scalar/rethink-microservice-transaction-db-tech-showcase-2026</link>
-        <dc:date>2026-12-10T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>「依頼される」から「湧き上がる」技術広報へ (Pauli)</title>
-        <link>https://speakerdeck.com/pauli/from-requested-to-organic-tech-pr</link>
         <dc:date>2026-12-10T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
