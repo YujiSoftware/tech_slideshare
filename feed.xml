@@ -6,6 +6,16 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>Claude Code × AVD 〜止めない・残さない・壊していい〜 (Hayato,@Mip9L)</title>
+        <link>https://www.docswell.com/s/Hayato/ZGN8MN-2026-12-15-005515</link>
+        <dc:date>2026-12-15T15:00:00Z</dc:date>
+    </item>
+    <item>
+        <title>Software Factory のその先 - プロダクト開発を支える "Open Kitchen" へ (izumin5210)</title>
+        <link>https://speakerdeck.com/izumin5210/beyond-the-software-factory-toward-an-open-kitchen</link>
+        <dc:date>2026-12-15T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>MapLibre Native Android の機能が充実してきた 〜 C Plugin API・Globe・Terrain 3D を動かしてみた 〜 (なかしょ)</title>
         <link>https://speakerdeck.com/nakasho/20261216-v7-maplibre</link>
         <dc:date>2026-12-15T15:00:00Z</dc:date>
@@ -94,15 +104,5 @@
         <title>Red Team推奨セキュリティ構成 (Ruslan Sayfiev)</title>
         <link>https://speakerdeck.com/cryptopeg/red-team-recommended-architecture-ja</link>
         <dc:date>2026-12-13T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>20261212_脆弱性が倍増する時代のセキュリティ (sei_ud)</title>
-        <link>https://speakerdeck.com/seiud/20261212-zeijakusei-ga-baizou-suru-jidai-no-sekyuriti-v1</link>
-        <dc:date>2026-12-13T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>言語と文化を超えて：多国籍チームとAIで仕様ギャップを埋める実践事例 (Alvin Mariogani)</title>
-        <link>https://speakerdeck.com/alvinmariogani/pm-se-conference-2026</link>
-        <dc:date>2026-12-12T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
