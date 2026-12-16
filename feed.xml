@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>AWS WAFの防御と可用性を両立するには？ (gr1m0h)</title>
+        <link>https://speakerdeck.com/grimoh/aws-waf-no-bougyo-to-kayousei-o-ryouritsu-suru-niha</link>
+        <dc:date>2026-12-15T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>『一人スクラム開発』のすゝめ ──要件定義からテストまでAIとソロで完走した実践記 (Haruka Sakihara)</title>
         <link>https://speakerdeck.com/harukasakihara/261215-aiengineeringsummittokyowinter2026</link>
         <dc:date>2026-12-15T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>【しろおび向け】ゼロからわかるセキュリティフレームワーク 〜「先人の知恵」を現場の「要件」に変える3つのコツ〜 (milkist)</title>
         <link>https://speakerdeck.com/milkist/zero-kara-wakaru-v1-1</link>
-        <dc:date>2026-12-11T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>MySQLのレプリケーション - はじめに - (Takanori Sejima)</title>
-        <link>https://speakerdeck.com/sejima/mysql-no-hajime-ni</link>
         <dc:date>2026-12-11T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
