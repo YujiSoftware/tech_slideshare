@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>MapLibre Native Android の機能が充実してきた 〜 C Plugin API・Globe・Terrain 3D を動かしてみた 〜 (なかしょ)</title>
+        <link>https://speakerdeck.com/nakasho/20261216-v7-maplibre</link>
+        <dc:date>2026-12-15T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>Devinを中心に構築するAI Botによるソフトウェアファクトリー (nazo,@nazo)</title>
         <link>https://www.docswell.com/s/nazo/KR8VY4-2026-12-14-130631</link>
         <dc:date>2026-12-15T15:00:00Z</dc:date>
@@ -99,10 +104,5 @@
         <title>言語と文化を超えて：多国籍チームとAIで仕様ギャップを埋める実践事例 (Alvin Mariogani)</title>
         <link>https://speakerdeck.com/alvinmariogani/pm-se-conference-2026</link>
         <dc:date>2026-12-12T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title> Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤 (tonkotsuboy_com)</title>
-        <link>https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868</link>
-        <dc:date>2026-12-11T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
