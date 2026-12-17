@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>あえてハーネスをゆるめる。 (Kenta Konaka (nakaji))</title>
+        <link>https://speakerdeck.com/nakaj1_man/the-end-of-design-harness</link>
+        <dc:date>2026-12-16T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>Claude Code × AVD 〜止めない・残さない・壊していい〜 (Hayato,@Mip9L)</title>
         <link>https://www.docswell.com/s/Hayato/ZGN8MN-2026-12-15-005515</link>
         <dc:date>2026-12-15T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>AI がコードを書く時代フロントエンドの専門性はどこに宿るか (azukiazusa)</title>
         <link>https://speakerdeck.com/azukiazusa1/slide-d6333a95-4249-47fb-846d-f5f7147c4460</link>
-        <dc:date>2026-12-13T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>Red Team推奨セキュリティ構成 (Ruslan Sayfiev)</title>
-        <link>https://speakerdeck.com/cryptopeg/red-team-recommended-architecture-ja</link>
         <dc:date>2026-12-13T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
