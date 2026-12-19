@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>What Comes After Agentic Coding (watany)</title>
+        <link>https://speakerdeck.com/watany/ai-kudou-kaihatsu-o-shikou-kara-jissen-he-agentic-coding-no-tsugi-ni-kuru-mono</link>
+        <dc:date>2026-12-19T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>AgentCore Gatewayで考えるユーザーの権限でのOAuth連携 (iganin)</title>
         <link>https://speakerdeck.com/hironobuiga/20261219-ai-builders-day-agentcore-gateway-oauth</link>
         <dc:date>2026-12-18T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>Claude Projects が便利すぎて Claude Code+Agent View から乗り換えた話 (morimorikochan)</title>
         <link>https://speakerdeck.com/diggymo/claude-projects-ga-benri-sugi-te-claude-code-agent-view-kara-norikaeta-hanashi</link>
-        <dc:date>2026-12-15T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>Sonnetで成果を出す設計と実践 (KintoTech_Dev)</title>
-        <link>https://speakerdeck.com/kintotechdev/sonnet-de-seika-o-dasu-sekkei-to-jissen</link>
         <dc:date>2026-12-15T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
