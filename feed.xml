@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>AWS re:Invent参加者を支える「みのるんエージェント」実装の舞台裏 (みのるん)</title>
+        <link>https://speakerdeck.com/minorun365/ai-builders-day</link>
+        <dc:date>2026-12-20T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>AI エージェント実行基盤「haro」と、 エージェントサンドボックスの未来 (sivchari)</title>
         <link>https://speakerdeck.com/sivchari/kubernetes-novice-tokyo-43</link>
         <dc:date>2026-12-20T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>Devinを中心に構築するAI Botによるソフトウェアファクトリー (nazo,@nazo)</title>
         <link>https://www.docswell.com/s/nazo/KR8VY4-2026-12-14-130631</link>
-        <dc:date>2026-12-15T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>AI時代のデータ基盤のつくり方 - 経営を動かすデータ基盤とAI時代のデータエンジニアの戦い方 - (harry)</title>
-        <link>https://speakerdeck.com/gappy50/kurashiru-data-ontology</link>
         <dc:date>2026-12-15T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
