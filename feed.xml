@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>AI エージェント実行基盤「haro」と、 エージェントサンドボックスの未来 (sivchari)</title>
+        <link>https://speakerdeck.com/sivchari/kubernetes-novice-tokyo-43</link>
+        <dc:date>2026-12-20T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>新規開発を3ヶ月止めて、AIに全振りしてCPOの思考をAI化するまで (tsubotax)</title>
         <link>https://speakerdeck.com/tsubotax/pmconf-2026-tsubotax</link>
         <dc:date>2026-12-20T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>AI時代のデータ基盤のつくり方 - 経営を動かすデータ基盤とAI時代のデータエンジニアの戦い方 - (harry)</title>
         <link>https://speakerdeck.com/gappy50/kurashiru-data-ontology</link>
-        <dc:date>2026-12-15T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>AWS WAFの防御と可用性を両立するには？ (gr1m0h)</title>
-        <link>https://speakerdeck.com/grimoh/aws-waf-no-bougyo-to-kayousei-o-ryouritsu-suru-niha</link>
         <dc:date>2026-12-15T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
