@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>このケース、どの Lambdaを使う？ ―現地で議論したユースケースで考える使い分け― @ AWS re:Invent 2026 re:Cap with KAG (ITK (Takumi Ikeda))</title>
+        <link>https://speakerdeck.com/itk13201/20261217-aws-reinvent-2026-recap</link>
+        <dc:date>2026-12-22T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>30分でわかるデータ指向アプリケーションデザイン 第2版 (Taro L. Saito)</title>
         <link>https://speakerdeck.com/xerial/2026-12-17-ddia2-in-30min</link>
         <dc:date>2026-12-21T15:00:00Z</dc:date>
@@ -99,10 +104,5 @@
         <title>あえてハーネスをゆるめる。 (Kenta Konaka (nakaji))</title>
         <link>https://speakerdeck.com/nakaj1_man/the-end-of-design-harness</link>
         <dc:date>2026-12-16T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>Claude Code × AVD 〜止めない・残さない・壊していい〜 (Hayato,@Mip9L)</title>
-        <link>https://www.docswell.com/s/Hayato/ZGN8MN-2026-12-15-005515</link>
-        <dc:date>2026-12-15T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
