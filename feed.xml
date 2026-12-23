@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>2026 GitHub Copilot ハーネス ふりかえり会議 (Toru Makabe)</title>
+        <link>https://speakerdeck.com/torumakabe/ghcp-harness-lookback2026</link>
+        <dc:date>2026-12-22T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>AI駆動開発を成果につなげる、ボトルネックの考察と立ち向かい方 (Kazutaka Saito)</title>
         <link>https://speakerdeck.com/kazutaka0116/ai-kudou-kaihatsu-o-seika-ni-tsunageru-botorunekku-no-kousatsu-to-tachimukaikata</link>
         <dc:date>2026-12-22T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>クソアプリを雑に50個以上作った人間の視点で話す個人開発入門 (DE TEIU (DE-TEIU))</title>
         <link>https://www.docswell.com/s/8895128/ZMQNJ9-2026-11-21-081855</link>
-        <dc:date>2026-12-17T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>5分でContent Mappersを完全に理解する (yamanoku)</title>
-        <link>https://speakerdeck.com/yamanoku/understanding-content-mappers-in-5-min</link>
         <dc:date>2026-12-17T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
