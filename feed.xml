@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>DevelopersIO 2026 知識の地図を描く  ─ オントロジーとは何か？ (Satoru Ishikawa)</title>
+        <link>https://speakerdeck.com/ishikawa_satoru/developersio-2026-chishiki-no-chizu-o-egaku-toha-nani-ka</link>
+        <dc:date>2026-12-22T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>このケース、どの Lambdaを使う？ ―現地で議論したユースケースで考える使い分け― @ AWS re:Invent 2026 re:Cap with KAG (ITK (Takumi Ikeda))</title>
         <link>https://speakerdeck.com/itk13201/20261217-aws-reinvent-2026-recap</link>
         <dc:date>2026-12-22T15:00:00Z</dc:date>
@@ -99,10 +104,5 @@
         <title>AI Agent Platform Novaの紹介 (Kenji Yano)</title>
         <link>https://speakerdeck.com/yanolab/ai-agent-platform-nova-no-shoukai-remote-agent-battle-2026-12-15</link>
         <dc:date>2026-12-17T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>あえてハーネスをゆるめる。 (Kenta Konaka (nakaji))</title>
-        <link>https://speakerdeck.com/nakaj1_man/the-end-of-design-harness</link>
-        <dc:date>2026-12-16T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
