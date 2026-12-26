@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>仕事の進め方が、変わった　〜Claudeありきで、仕事を組み直す〜（社外公開版） (ふくだ（fukuda ryu）)</title>
+        <link>https://speakerdeck.com/rfdnxbro/shigoto-no-susumekata-ga-kawata-shagai-koukaiban</link>
+        <dc:date>2026-12-26T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>IaCツールの今どき事情から考える、AI駆動時代のCDKローカル開発 2026 (kawahara kenta)</title>
         <link>https://speakerdeck.com/kenpi13/cdk2026update-local-environment</link>
         <dc:date>2026-12-23T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>2027 年の崖を超えよう :  AI エージェントで事業も組み替える  AI BPR (AI-driven Business Process Re-engineering) (Takahiro Kubo)</title>
         <link>https://speakerdeck.com/icoxfog417/ai-bpr-in-jaws-ug-ai-builder-day</link>
-        <dc:date>2026-12-18T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>AIエージェントなら AgentCore が良いってホント︖ 〜Lambda 派とAgentCore 派が語る実⾏環境の選び⽅〜 AI BUILDERS DAY 2026 / ai-builders-day-2026-lambda-vs-agentcore (geeawa)</title>
-        <link>https://speakerdeck.com/gawa/ai-builders-day-2026-lambda-vs-agentcore</link>
         <dc:date>2026-12-18T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
