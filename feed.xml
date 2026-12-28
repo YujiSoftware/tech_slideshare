@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>20261225_海外登壇にチャレンジしてみよう (ponponmikan)</title>
+        <link>https://speakerdeck.com/ponponmikankan/20261225-kaigai-toudan-ni-charenji-shi-te-miyou</link>
+        <dc:date>2026-12-28T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>そのAIの出力、 誰がどうやって「良い」 決めるのか〜PM主導のAIプロダクトの評価(Al Evals) の話〜 (Kaku Maeda)</title>
         <link>https://speakerdeck.com/kakumaeda/pmconf2026-ai-evals</link>
         <dc:date>2026-12-26T15:00:00Z</dc:date>
@@ -99,10 +104,5 @@
         <title>What Comes After Agentic Coding (watany)</title>
         <link>https://speakerdeck.com/watany/ai-kudou-kaihatsu-o-shikou-kara-jissen-he-agentic-coding-no-tsugi-ni-kuru-mono</link>
         <dc:date>2026-12-19T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>AgentCore Gatewayで考えるユーザーの権限でのOAuth連携 (iganin)</title>
-        <link>https://speakerdeck.com/hironobuiga/20261219-ai-builders-day-agentcore-gateway-oauth</link>
-        <dc:date>2026-12-18T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
