@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>DBについての基礎説明（MySQL編） - コロプラ 2026年度 新卒研修 (COLOPL Inc.)</title>
+        <link>https://speakerdeck.com/colopl/database-fundamentals-mysql-edition</link>
+        <dc:date>2026-12-30T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>残念院さんの3Dモデル制作記【顔編】AIで顔を3Dにして、自分の表情で動かすまで（前編・後編）</title>
         <link>https://docs.google.com/presentation/d/1GMhd2ICzfUoOniAF1dIowQ7qwVlFZBGi4aF8p5TguVM/preview</link>
         <dc:date>2026-12-30T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>AI エージェント実行基盤「haro」と、 エージェントサンドボックスの未来 (sivchari)</title>
         <link>https://speakerdeck.com/sivchari/kubernetes-novice-tokyo-43</link>
-        <dc:date>2026-12-20T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>新規開発を3ヶ月止めて、AIに全振りしてCPOの思考をAI化するまで (tsubotax)</title>
-        <link>https://speakerdeck.com/tsubotax/pmconf-2026-tsubotax</link>
         <dc:date>2026-12-20T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
