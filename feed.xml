@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>AWS Key Management Show 〜クラウドの鍵とリアルの鍵〜 (Shun Yoshie)</title>
+        <link>https://speakerdeck.com/syoshie/aws-key-management-show</link>
+        <dc:date>2026-12-31T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>AIエージェントの理論と実践: 仕組みから評価と改善まで (Databricks Free Edition ハンズオン) (Takaaki Yayoi)</title>
         <link>https://speakerdeck.com/taka_aki/ai-ejento-no-riron-to-jissen-tooshiban</link>
         <dc:date>2026-12-30T15:00:00Z</dc:date>
@@ -99,10 +104,5 @@
         <title>AIが攻める時代にAIで守る脆弱性対応基盤をつくる (LINEヤフーTech (LY Corporation Tech))</title>
         <link>https://speakerdeck.com/lycorptech_jp/20261217a</link>
         <dc:date>2026-12-21T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>顧客はAIを求めていない。それでもAIで事業は伸びた BtoB SaaSの爆速成長の作り方 (SansanTech)</title>
-        <link>https://speakerdeck.com/sansantech/261217_3</link>
-        <dc:date>2026-12-20T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
