@@ -6,6 +6,16 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>AIエージェントの理論と実践: 仕組みから評価と改善まで (Databricks Free Edition ハンズオン) (Takaaki Yayoi)</title>
+        <link>https://speakerdeck.com/taka_aki/ai-ejento-no-riron-to-jissen-tooshiban</link>
+        <dc:date>2026-12-30T15:00:00Z</dc:date>
+    </item>
+    <item>
+        <title>全社展開の先へ：AIワークスペースの定着と運用の省力化 (原田新也)</title>
+        <link>https://speakerdeck.com/haradasn/1215-m-1040-20261202-mitsubishijuukou-aies2026</link>
+        <dc:date>2026-12-30T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>DBについての基礎説明（MySQL編） - コロプラ 2026年度 新卒研修 (COLOPL Inc.)</title>
         <link>https://speakerdeck.com/colopl/database-fundamentals-mysql-edition</link>
         <dc:date>2026-12-30T15:00:00Z</dc:date>
@@ -93,16 +103,6 @@
     <item>
         <title>顧客はAIを求めていない。それでもAIで事業は伸びた BtoB SaaSの爆速成長の作り方 (SansanTech)</title>
         <link>https://speakerdeck.com/sansantech/261217_3</link>
-        <dc:date>2026-12-20T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>AWS re:Invent参加者を支える「みのるんエージェント」実装の舞台裏 (みのるん)</title>
-        <link>https://speakerdeck.com/minorun365/ai-builders-day</link>
-        <dc:date>2026-12-20T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>AI エージェント実行基盤「haro」と、 エージェントサンドボックスの未来 (sivchari)</title>
-        <link>https://speakerdeck.com/sivchari/kubernetes-novice-tokyo-43</link>
         <dc:date>2026-12-20T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
