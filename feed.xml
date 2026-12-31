@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>残念院さんの3Dモデル制作記【顔編】AIで顔を3Dにして、自分の表情で動かすまで（前編・後編）</title>
+        <link>https://docs.google.com/presentation/d/1GMhd2ICzfUoOniAF1dIowQ7qwVlFZBGi4aF8p5TguVM/preview</link>
+        <dc:date>2026-12-30T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>「すべてをLLMで判断しない」エージェント設計 〜意思決定モデル導入の現在地と拡張性を持った設計パターン紹介〜 (ShichijoYuhi)</title>
         <link>https://speakerdeck.com/shichijoyuhi/20261219-ai-builders-day-2026-decision-upload</link>
         <dc:date>2026-12-30T15:00:00Z</dc:date>
@@ -98,11 +103,6 @@
     <item>
         <title>新規開発を3ヶ月止めて、AIに全振りしてCPOの思考をAI化するまで (tsubotax)</title>
         <link>https://speakerdeck.com/tsubotax/pmconf-2026-tsubotax</link>
-        <dc:date>2026-12-20T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>「学び」と「実践」をつなげ、現場を改善する (Hiroki Iseri)</title>
-        <link>https://speakerdeck.com/goyoki/learn-and-transform-the-team</link>
         <dc:date>2026-12-20T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
