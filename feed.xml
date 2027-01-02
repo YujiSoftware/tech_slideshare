@@ -6,6 +6,11 @@
         <description>インターネット上に公開された技術系勉強会のスライドをツイートするbotです。</description>
     </channel>
     <item>
+        <title>Kiro Crewでつくるソフトウェアファクトリー (matsukada)</title>
+        <link>https://speakerdeck.com/licux/20261219-ai-builders-day</link>
+        <dc:date>2027-01-01T15:00:00Z</dc:date>
+    </item>
+    <item>
         <title>「これ誰が決めるの？」をなくしチームに主体性を取り戻す── 組織の意思決定を可視化し、変えにいく具体的方法 (Kota Murase)</title>
         <link>https://speakerdeck.com/z_mrs/pmconf2026-kyouyuuyou</link>
         <dc:date>2027-01-01T15:00:00Z</dc:date>
@@ -99,10 +104,5 @@
         <title>このケース、どの Lambdaを使う？ ―現地で議論したユースケースで考える使い分け― @ AWS re:Invent 2026 re:Cap with KAG (ITK (Takumi Ikeda))</title>
         <link>https://speakerdeck.com/itk13201/20261217-aws-reinvent-2026-recap</link>
         <dc:date>2026-12-22T15:00:00Z</dc:date>
-    </item>
-    <item>
-        <title>30分でわかるデータ指向アプリケーションデザイン 第2版 (Taro L. Saito)</title>
-        <link>https://speakerdeck.com/xerial/2026-12-17-ddia2-in-30min</link>
-        <dc:date>2026-12-21T15:00:00Z</dc:date>
     </item>
 </rdf:RDF>
